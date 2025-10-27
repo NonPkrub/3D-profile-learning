@@ -127,9 +127,5 @@ src/
 
 Built with ❤️ following the [JavaScript Mastery](https://www.youtube.com/@javascriptmastery) tutorial.
 
----
 
-```
-
----
 
